@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "partyinviter",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"name": "MCPVP Party Inviter",
 	"description": "Host a party by typing a number with 'for' (e.g. '222 for axe'). Players who then type that number get a clickable chat message that invites them with one click. If someone else claims the same number with a 'for' message, your party is overwritten and invites stop. Heavily inspired by Chat Waypoint.",
 	"authors": [
